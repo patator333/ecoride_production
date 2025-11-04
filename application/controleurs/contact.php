@@ -10,7 +10,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {  // vérifie si la requête http es
     $email = trim($_POST['email'] ?? '');                   // par sécurité si php ne récupère pas de valeur pour nom mail et commentaires
                                                             // affectation d'une variable vide
     $commentaire = trim($_POST['commentaire'] ?? '');
-
+ 
                                                             // affecte à la variable $nom la valeur envoyée par POST en supprimant les espaces
                                                             // inutile en début et fin de chaîne
 

@@ -1,6 +1,6 @@
 <?php
 
-require_once __DIR__ . '/../config/config.php'; // charge le fichier de configuration général
+require_once __DIR__ . '/config/config.php'; // charge le fichier de configuration général
 
 // __DIR__ constante magique qui renvoie le chemin absolu du dossier où se trouve le fichier en cours public/
 // équivalent à écrire require_once /ecoride/config/config.php

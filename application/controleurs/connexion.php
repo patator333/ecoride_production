@@ -7,7 +7,7 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-$message = '';
+$message = ''; 
 $email = '';
 
 // Vérifier si le formulaire est soumis

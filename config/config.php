@@ -7,14 +7,14 @@ define('APP_PATH', ROOT_PATH . '/application'); // équivalent à c:\wamp64\www\
 
 define('PUBLIC_PATH', ROOT_PATH . '/public');   // équivalent à C:\wamp64\www\ecoride/public
 
-define('PUBLIC_URL', '/Ecoride/public');      // redirige le localhost vers le dossier public pour qu'il tape dans index.php
+define('PUBLIC_URL', '/public');      // redirige le localhost vers le dossier public pour qu'il tape dans index.php
 
 
 try {
     $pdo = new PDO(
-        'mysql:host=localhost;dbname=ecoride;charset=utf8mb4',
-        'root',
-        'feat981BUFF898!'           
+        'mysql:host=matchekecoride.mysql.db;dbname=matchekecoride;charset=utf8mb4',
+        'matchekecoride',
+        'feat981BUFF898A'           
     );
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 } catch (PDOException $e) {
